@@ -2,6 +2,8 @@
 #include "Stack.h"
 using namespace std;
 
+//Implement basic stack operations
+
 //Pushes an integer onto the top of the stack
 void Stack::push(int el) {
 list.addToHead(el);
